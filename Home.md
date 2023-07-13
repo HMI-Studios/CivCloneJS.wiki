@@ -3,7 +3,7 @@ Welcome to the CivCloneJS wiki!
 CivClone is, as the name implies, a game inspired by Sid Meier's Civilizations series. It is implemented in TypeScript to be able to run in a browser, and it's designed to be able to accept connections from any client.
 
 ### Gameplay
-* Game Mechanics
+* [Game Mechanics](https://github.com/kjniemela/CivCloneJS/wiki/Game-Mechanics)
 * Units
 * Tiles
 * Science Tree
